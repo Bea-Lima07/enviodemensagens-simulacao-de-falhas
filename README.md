@@ -1,6 +1,6 @@
  Simulação de Envio de Mensagens com Falhas
 
-Aplicação desenvolvida em **Python** com o objetivo de **simular a comunicação entre dois pontos (nós)** em uma rede, permitindo analisar o comportamento do sistema diante de **falhas, atrasosússia, atrasos e perda de conectividade**.
+Aplicação desenvolvida em **Python** com o objetivo de **simular a comunicação entre dois pontos (nós)** em uma rede, permitindo analisar o comportamento do sistema diante de **falhas, atrasos e perda de conectividade**.
 
 ---
 
